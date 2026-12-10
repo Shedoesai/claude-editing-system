@@ -1,5 +1,6 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- DOORS: set data-doors="open" to show the Circle "Get the challenge" buttons, "closed" for waitlist only -->
+<html lang="en" data-doors="closed"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>The Claude Editing Challenge</title>
 <meta name="description" content="The Claude Editing Challenge: 3 days from idea to finished reel. Write it, film it, let Claude edit it. Join the waitlist.">
 <meta property="og:title" content="The Claude Editing Challenge">
@@ -363,7 +364,8 @@ section{padding-block:96px}
 .buy-now{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:15.5px;color:var(--muted)}
 .buy-now a{color:var(--clay);font-weight:600;text-decoration:none}
 .buy-now a:hover{text-decoration:underline}
-@media (max-width:640px){.hide-sm{display:none}}
+@media (max-width:640px){html[data-doors="open"] .hide-sm-open{display:none}}
+html[data-doors="closed"] .open-only,html[data-doors="open"] .closed-only{display:none!important}
 .hnav .cta{white-space:nowrap}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 @media (max-width:520px){.wl .row{grid-template-columns:minmax(0,1fr)}}
@@ -517,7 +519,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
 <header>
   <div class="wrap">
     <a class="brand" href="https://www.instagram.com/shedoesai" target="_blank" rel="noopener">shedoesai<small>The Claude Editing Challenge</small></a>
-    <div class="hnav"><a class="hlink hide-sm" href="/guides">Free guides</a><a class="hlink js-join hide-sm" href="#join">Join the waitlist</a><a class="cta small" href="https://shedoesai.circle.so/checkout/the-claude-editing-challenge">Get the challenge</a></div>
+    <div class="hnav"><a class="hlink hide-sm-open" href="/guides">Free guides</a><a class="hlink js-join hide-sm-open open-only" href="#join">Join the waitlist</a><a class="cta small js-join closed-only" href="#join">Join the waitlist</a><a class="cta small open-only" href="https://shedoesai.circle.so/checkout/the-claude-editing-challenge">Get the challenge</a></div>
   </div>
 </header>
 
@@ -827,7 +829,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
         <p class="big"><span id="r-h">39</span> hours</p>
         <p class="sub">editing. That's <b id="r-d">5 full workdays</b><span id="r-w"></span>.</p>
         <p class="hand-note">That's the time I got back. Imagine what you'd film with it.</p>
-        <a class="cta" href="https://shedoesai.circle.so/checkout/the-claude-editing-challenge">Get the challenge <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="cta closed-only" href="#join">Join the waitlist <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="cta open-only" href="https://shedoesai.circle.so/checkout/the-claude-editing-challenge">Get the challenge <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
   </div>
@@ -853,7 +855,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
         <p class="err" role="alert" hidden></p>
       </form>
       <p class="fine">No spam, unsubscribe anytime.</p>
-      <p class="buy-now">Ready to start today? <a href="https://shedoesai.circle.so/checkout/the-claude-editing-challenge">Get the challenge &rarr;</a></p>
+      <p class="buy-now open-only">Ready to start today? <a href="https://shedoesai.circle.so/checkout/the-claude-editing-challenge">Get the challenge &rarr;</a></p>
     </div>
   </div>
 </section>
