@@ -897,14 +897,15 @@ document.querySelectorAll(".js-join").forEach(a => a.addEventListener("click", e
 }));
 document.querySelectorAll("form.wl").forEach(form => {
   const btn = form.querySelector('button[type="submit"]'), err = form.querySelector(".err");
-  const fail = msg => { err.innerHTML = msg; err.hidden = false; btn.disabled = false; };
+  const label = btn.innerHTML;
+  const fail = msg => { err.innerHTML = msg; err.hidden = false; btn.disabled = false; btn.innerHTML = label; };
   form.addEventListener("submit", async e => {
     e.preventDefault();
     const name = form.first_name.value.trim(), email = form.email.value.trim();
     err.hidden = true;
     if (!name) return fail("Add your first name.");
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail("That email doesn't look right.");
-    btn.disabled = true;
+    btn.disabled = true; btn.textContent = "Joining…";
     try {
       const r = await fetch("/api/subscribe", { method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ first_name: name, email, company: form.company.value }) });

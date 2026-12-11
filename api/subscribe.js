@@ -17,13 +17,14 @@ module.exports = async (req, res) => {
 
   try {
     // Tagging can fail after the sign-up itself worked; the visitor still counts as signed up.
-    await addToList({
+    const tagged = await addToList({
       email, firstName,
       tag: process.env.BEEHIIV_TAG || "course-waitlist",
       source: "waitlist-page",
       referrer: req.headers.referer,
       welcomeEmail: true
     });
+    if (!tagged) console.error("waitlist sign-up saved but not tagged", email);
     return res.status(200).json({ ok: true });
   } catch (err) {
     console.error("email list error", err);
