@@ -2,7 +2,7 @@
 <!-- DOORS: set data-doors="open" to show the Circle "Get the challenge" buttons, "closed" for waitlist only -->
 <html lang="en" data-doors="closed"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>The Claude Editing Challenge</title>
-<meta name="description" content="The Claude Editing Challenge: 3 days from idea to finished reel. Write it, film it, let Claude edit it. Join the waitlist.">
+<meta name="description" content="The Claude Editing Challenge: turn your raw phone video into a finished reel with Claude in 3 days. No editing app, no code. Join the waitlist.">
 <meta property="og:title" content="The Claude Editing Challenge">
 <meta property="og:description" content="3 days from idea to finished reel. Write it, film it, let Claude edit it. Join the waitlist.">
 <meta property="og:image" content="https://www.shedoesai.com/media/claude-edit-poster.jpg">
@@ -557,12 +557,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
   <div class="hero-board board">
     <span class="note" aria-hidden="true">organic or sponsored, Claude edits it all</span>
     <div class="reels hero-reels">
-      <figure class="pol"><span class="tape" aria-hidden="true"></span><div class="shot"><video src="/media/reel-chatcut.mp4" poster="/media/reel-chatcut-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Sponsored ChatCut reel edited by Claude, August 2026"></video><span class="tap">tap for sound</span></div><figcaption>ChatCut video</figcaption></figure>
-      <figure class="pol"><span class="tape" aria-hidden="true"></span><div class="shot"><video src="/media/reel-effects.mp4" poster="/media/reel-effects-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Reel with Claude-made effects"></video><span class="tap">tap for sound</span></div><figcaption>organic</figcaption></figure>
-      <figure class="pol"><span class="tape" aria-hidden="true"></span><div class="shot"><video src="/media/claude-edit.mp4" poster="/media/claude-edit-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="This entire video was edited by Claude"></video><span class="tap">tap for sound</span></div><figcaption>organic</figcaption></figure>
-      <figure class="pol"><span class="tape" aria-hidden="true"></span><div class="shot"><video src="/media/reel-bluehost.mp4" poster="/media/reel-bluehost-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Brand deal reel edited by Claude"></video><span class="tap">tap for sound</span></div><figcaption>Bluehost video</figcaption></figure>
-      <figure class="pol"><span class="tape" aria-hidden="true"></span><div class="shot"><video src="/media/reel-heygen.mp4" poster="/media/reel-heygen-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Sponsored HeyGen reel edited by Claude"></video><span class="tap">tap for sound</span></div><figcaption>HeyGen video</figcaption></figure>
-      <figure class="pol"><span class="tape" aria-hidden="true"></span><div class="shot"><video src="/media/reel-coderabbit.mp4" poster="/media/reel-coderabbit-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Sponsored CodeRabbit reel edited by Claude"></video><span class="tap">tap for sound</span></div><figcaption>CodeRabbit video</figcaption></figure>
+      <figure class="pol"><span class="tape" aria-hidden="true"></span><div class="shot"><video data-src="/media/reel-chatcut.mp4" poster="/media/reel-chatcut-poster.jpg" autoplay muted loop playsinline preload="none" aria-label="Sponsored ChatCut reel edited by Claude, August 2026"></video><span class="tap">tap for sound</span></div><figcaption>ChatCut video</figcaption></figure>
+      <figure class="pol"><span class="tape" aria-hidden="true"></span><div class="shot"><video data-src="/media/reel-effects.mp4" poster="/media/reel-effects-poster.jpg" autoplay muted loop playsinline preload="none" aria-label="Reel with Claude-made effects"></video><span class="tap">tap for sound</span></div><figcaption>organic</figcaption></figure>
+      <figure class="pol"><span class="tape" aria-hidden="true"></span><div class="shot"><video data-src="/media/claude-edit.mp4" poster="/media/claude-edit-poster.jpg" autoplay muted loop playsinline preload="none" aria-label="This entire video was edited by Claude"></video><span class="tap">tap for sound</span></div><figcaption>organic</figcaption></figure>
+      <figure class="pol"><span class="tape" aria-hidden="true"></span><div class="shot"><video data-src="/media/reel-bluehost.mp4" poster="/media/reel-bluehost-poster.jpg" autoplay muted loop playsinline preload="none" aria-label="Brand deal reel edited by Claude"></video><span class="tap">tap for sound</span></div><figcaption>Bluehost video</figcaption></figure>
+      <figure class="pol"><span class="tape" aria-hidden="true"></span><div class="shot"><video data-src="/media/reel-heygen.mp4" poster="/media/reel-heygen-poster.jpg" autoplay muted loop playsinline preload="none" aria-label="Sponsored HeyGen reel edited by Claude"></video><span class="tap">tap for sound</span></div><figcaption>HeyGen video</figcaption></figure>
+      <figure class="pol"><span class="tape" aria-hidden="true"></span><div class="shot"><video data-src="/media/reel-coderabbit.mp4" poster="/media/reel-coderabbit-poster.jpg" autoplay muted loop playsinline preload="none" aria-label="Sponsored CodeRabbit reel edited by Claude"></video><span class="tap">tap for sound</span></div><figcaption>CodeRabbit video</figcaption></figure>
     </div>
     <div class="sticky" aria-hidden="true">all edited<br>by Claude</div>
   </div>
@@ -588,7 +588,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
       <figure class="pol pol-raw"><span class="ba-tag">Before</span>
         <span class="tape" aria-hidden="true"></span>
         <div class="shot">
-          <video id="v-raw" src="/media/raw-claude-edit.mp4" poster="/media/raw-start.jpg" autoplay muted loop playsinline preload="auto" aria-label="The raw, unedited clip"></video>
+          <video id="v-raw" data-src="/media/raw-claude-edit.mp4" poster="/media/raw-start.jpg" autoplay muted loop playsinline preload="none" aria-label="The raw, unedited clip"></video>
         </div>
         <figcaption>raw file</figcaption>
       </figure>
@@ -599,7 +599,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
       <figure class="pol pol-edit"><span class="ba-tag on">After</span>
         <span class="tape" aria-hidden="true" style="transform:translateX(-50%) rotate(5deg)"></span>
         <div class="shot">
-          <video id="v-edit" src="/media/claude-edit.mp4" poster="/media/claude-edit-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="The same clip after Claude's edit"></video>
+          <video id="v-edit" data-src="/media/claude-edit.mp4" poster="/media/claude-edit-poster.jpg" autoplay muted loop playsinline preload="none" aria-label="The same clip after Claude's edit"></video>
           <button class="sound" id="sound" type="button" aria-pressed="false">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path id="snd-wave" d="M22 9l-6 6M16 9l6 6"/></svg>
             <span id="sound-label">Sound off</span>
@@ -697,7 +697,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
         <div class="pol">
           <span class="tape" aria-hidden="true"></span>
           <div class="lab-frame" id="lab-frame">
-            <div class="lab-zoom" id="lab-zoom"><video id="lab-video" src="/media/raw-studio.mp4" poster="/media/raw-studio-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="My raw clip with the effects you pick layered on top"></video></div>
+            <div class="lab-zoom" id="lab-zoom"><video id="lab-video" data-src="/media/raw-studio.mp4" poster="/media/raw-studio-poster.jpg" autoplay muted loop playsinline preload="none" aria-label="My raw clip with the effects you pick layered on top"></video></div>
             <div class="grade" aria-hidden="true"></div>
             <div class="hook" id="lab-hook" aria-hidden="true"></div>
             <div id="lab-pops" aria-hidden="true"></div>
@@ -767,9 +767,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
         <div class="prompt"><span class="tape" aria-hidden="true"></span><span class="eyebrow">What I asked for</span><p>Make 3 trial reels from this take. Open each one with a different line from the video and a different visual hook. Same edit after that.</p></div>
       </div>
       <div class="vars">
-        <figure class="pol var"><span class="tape" aria-hidden="true"></span><div class="shot hk h-a" data-segs="13.40-15.78,0-13.38"><video src="/media/hook-a.mp4" poster="/media/hook-a-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><div class="flash" aria-hidden="true"></div><div class="vhook">Edit by <b>chatting</b></div><div class="vcap"></div></div><figcaption>A · zoom</figcaption></figure>
-        <figure class="pol var"><span class="tape" aria-hidden="true"></span><div class="shot hk h-b" data-segs="15.92-20.80,0-13.38"><video src="/media/hook-b.mp4" poster="/media/hook-b-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><div class="flash" aria-hidden="true"></div><div class="vhook">The <b>best part</b> first</div><div class="vcap"></div></div><figcaption>B · flash</figcaption></figure>
-        <figure class="pol var"><span class="tape" aria-hidden="true"></span><div class="shot hk h-c" data-segs="0-13.38"><video src="/media/hook-c.mp4" poster="/media/hook-c-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><div class="flash" aria-hidden="true"></div><div class="vhook">Raw footage <b>→ reel</b></div><div class="vcap"></div></div><figcaption>C · B&amp;W</figcaption></figure>
+        <figure class="pol var"><span class="tape" aria-hidden="true"></span><div class="shot hk h-a" data-segs="13.40-15.78,0-13.38"><video data-src="/media/hook-a.mp4" poster="/media/hook-a-poster.jpg" autoplay muted loop playsinline preload="none" aria-hidden="true"></video><div class="flash" aria-hidden="true"></div><div class="vhook">Edit by <b>chatting</b></div><div class="vcap"></div></div><figcaption>A · zoom</figcaption></figure>
+        <figure class="pol var"><span class="tape" aria-hidden="true"></span><div class="shot hk h-b" data-segs="15.92-20.80,0-13.38"><video data-src="/media/hook-b.mp4" poster="/media/hook-b-poster.jpg" autoplay muted loop playsinline preload="none" aria-hidden="true"></video><div class="flash" aria-hidden="true"></div><div class="vhook">The <b>best part</b> first</div><div class="vcap"></div></div><figcaption>B · flash</figcaption></figure>
+        <figure class="pol var"><span class="tape" aria-hidden="true"></span><div class="shot hk h-c" data-segs="0-13.38"><video data-src="/media/hook-c.mp4" poster="/media/hook-c-poster.jpg" autoplay muted loop playsinline preload="none" aria-hidden="true"></video><div class="flash" aria-hidden="true"></div><div class="vhook">Raw footage <b>→ reel</b></div><div class="vcap"></div></div><figcaption>C · B&amp;W</figcaption></figure>
       </div>
     </div>
 
@@ -780,9 +780,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
         <div class="prompt"><span class="tape" aria-hidden="true"></span><span class="eyebrow">What I asked for</span><p>Edit this in 3 different looks: one clean, one bold, one fun with pop-ups. Show them side by side.</p></div>
       </div>
       <div class="vars">
-        <figure class="pol var"><span class="tape" aria-hidden="true"></span><div class="shot v-clean"><video src="/media/raw-studio.mp4" poster="/media/raw-studio-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><div class="vcap"></div></div><figcaption>clean</figcaption></figure>
-        <figure class="pol var"><span class="tape" aria-hidden="true"></span><div class="shot v-bold"><video src="/media/raw-studio.mp4" poster="/media/raw-studio-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><div class="vcap"></div></div><figcaption>bold</figcaption></figure>
-        <figure class="pol var"><span class="tape" aria-hidden="true"></span><div class="shot v-pop"><video src="/media/raw-studio.mp4" poster="/media/raw-studio-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><div class="vcap"></div></div><figcaption>pop</figcaption></figure>
+        <figure class="pol var"><span class="tape" aria-hidden="true"></span><div class="shot v-clean"><video data-src="/media/raw-studio.mp4" poster="/media/raw-studio-poster.jpg" autoplay muted loop playsinline preload="none" aria-hidden="true"></video><div class="vcap"></div></div><figcaption>clean</figcaption></figure>
+        <figure class="pol var"><span class="tape" aria-hidden="true"></span><div class="shot v-bold"><video data-src="/media/raw-studio.mp4" poster="/media/raw-studio-poster.jpg" autoplay muted loop playsinline preload="none" aria-hidden="true"></video><div class="vcap"></div></div><figcaption>bold</figcaption></figure>
+        <figure class="pol var"><span class="tape" aria-hidden="true"></span><div class="shot v-pop"><video data-src="/media/raw-studio.mp4" poster="/media/raw-studio-poster.jpg" autoplay muted loop playsinline preload="none" aria-hidden="true"></video><div class="vcap"></div></div><figcaption>pop</figcaption></figure>
       </div>
     </div>
 
@@ -1119,4 +1119,14 @@ const gapEl = document.querySelector(".gap");
 if (gapEl) { if ("IntersectionObserver" in window) { const io = new IntersectionObserver(e => { if (e[0].isIntersecting) { gapEl.classList.add("go"); io.disconnect(); } }, {threshold: .4}); io.observe(gapEl); } else gapEl.classList.add("go"); }
 </script>
 
+<script>
+// Load each video only when it is near the screen, and pause it when it scrolls away (saves mobile data).
+(function(){
+  const vids=[...document.querySelectorAll("video[data-src]")];
+  const load=v=>{ if(!v.getAttribute("src")){ v.src=v.dataset.src; } if(v.hasAttribute("autoplay")) v.play().catch(()=>{}); };
+  if(!("IntersectionObserver" in window)){ vids.forEach(load); return; }
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ const v=e.target; if(e.isIntersecting) load(v); else if(v.getAttribute("src")&&v.muted) v.pause(); }),{rootMargin:"300px 0px"});
+  vids.forEach(v=>io.observe(v));
+})();
+</script>
 </body></html>
