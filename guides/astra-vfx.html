@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Create Cinematic VFX with ChatGPT Astra 6.3 · shedoesai</title>
+<meta name="description" content="How I turned simple hand gestures into cinematic VFX with ChatGPT Astra 6.3 in Codex. 6 effects, how to film each one, and every prompt. No After Effects, no coding skills.">
+<meta property="og:title" content="How to Create Cinematic VFX with ChatGPT Astra 6.3">
+<meta property="og:description" content="6 effects, how to film each one, and every prompt. No After Effects. No coding skills required.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;800&family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/guides/guides.css">
+<style>
+.fxc .how{font-size:15px;color:#5b5148;margin:10px 0 0}
+.fxc .how b{color:var(--paper-ink);font-weight:600}
+.fxc .lookslike{font-size:15px;color:#5b5148;margin:8px 0 0}
+.fxc .lookslike b{color:var(--paper-ink);font-weight:600}
+.steps{counter-reset:s;list-style:none;margin:16px 0 0!important;padding:0;display:grid;gap:10px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;gap:12px;background:#f3ece0;border-radius:8px;padding:14px 18px;margin:0!important;font-size:15px}
+.steps li::before{content:counter(s);font-family:Caveat,cursive;font-size:28px;line-height:.9;color:#b9643b}
+.prompt.small{padding:16px 96px 16px 22px;margin:10px 0}
+.prompt.big{font-size:13.5px;border:2px solid var(--accent)}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="/guides"><b>shedoesai</b><span class="mono hide-sm">Free guides</span></a>
+  <div class="navlinks">
+    <a class="plain on" href="/guides">Guides</a>
+    <a class="plain" href="/editing">The Claude Editing Challenge</a>
+    <a class="pill" href="/editing#join">Join the waitlist</a>
+  </div>
+</div></nav>
+<div class="wrap crumb"><a href="/guides">← All free guides</a></div>
+<header class="wrap ghero">
+  <div><span class="badge"><i></i>You commented PROMPT</span><h1>How to Create Cinematic VFX with ChatGPT Astra 6.3</h1><p class="lead"><b>No After Effects. No coding skills required.</b> I filmed myself doing a few simple hand gestures in my studio, uploaded the footage and worked with ChatGPT Astra 6.3 in Codex. It coded every visual effect, and even the sound effects, right on top of my video. I didn't write a single line of code myself. Here's exactly how to make your own.</p><div class="facts"><span class="badge">🎬 ChatGPT Astra 6.3 + Codex</span><span class="badge">✨ 6 effects</span><span class="badge">🔊 Sound effects included</span></div></div>
+  <figure class="polaroid"><span class="tape"></span><img src="/guides/assets/astra-vfx-cover.jpg" alt="Glowing neon word ASTRA written in the air over a starry background"><figcaption class="cap">write it in the air</figcaption></figure>
+</header>
+<section class="paper"><div class="wrap body">
+  <aside class="toc"><span class="mono">In this guide</span><a href="#need">What you need</a><a href="#film">How to film your video</a><a href="#effects">The 6 effects</a><a href="#create">How to create the effects</a><a href="#master">The master prompt</a><a href="#refine">How to refine your results</a><a href="#bonus">Bonus: the before-and-after reel</a></aside>
+  <article class="content">
+
+<div id="need" class="step"><span class="num">Before you start</span><h2>What you need</h2><div class="need"><div><b>ChatGPT with Astra 6.3 + Codex</b>Astra 6.3 is on the paid ChatGPT plans, not the free one.</div><div><b>A smartphone or camera</b>Your phone is perfect.</div><div><b>A tripod or stable surface</b>The camera must not move at all.</div><div><b>A few simple hand gestures</b>And the prompts in this guide.</div></div><div class="note"><b>Be patient with round one.</b> My own video took several rounds of feedback before I was happy with it. The master prompt below is everything I learned along the way, packed into one message, so you'll get there faster. Expect a few rounds of refinement anyway, that's normal.</div></div>
+
+<div id="film" class="step"><span class="num">Step 1</span><h2>How to film your video</h2><p>Good footage makes everything easier, because ChatGPT has to track your hands and face. This is my setup:</p><ul><li><b>Vertical video, 9:16</b></li><li><b>Camera on a tripod</b>, and it doesn't move</li><li><b>Medium shot</b> showing your upper body</li><li><b>Dark background</b>, so the glow really pops</li><li><b>Good light on your face and hands</b></li><li><b>Enough space around your hands</b> for the effects</li><li><b>No talking needed</b></li></ul><div class="tips"><div class="tip"><span>1</span><div><b>3 to 5 seconds per gesture.</b> Leave a short pause before and after each movement, so it's clear where one effect ends and the next begins.</div></div><div class="tip"><span>2</span><div><b>Move slowly.</b> Fast movements are harder to track. Slow and clear gives the best result.</div></div><div class="tip"><span>3</span><div><b>One video or separate clips.</b> Film all six gestures in one continuous take, or one clip per effect. Both work.</div></div></div></div>
+
+<div id="effects" class="step"><span class="num">Step 2</span><h2>The 6 effects</h2><p>For each effect: how to film the gesture, what you'll get, and a prompt for that effect alone. Want all six at once? Use <a href="#master">the master prompt</a> instead.</p><div class="fx">
+
+<div class="fxc"><h3><b>1. Neon writing</b>electric-blue light trail</h3><p class="how"><b>How to film:</b> Raise your index finger and pretend you're writing on an invisible glass surface in front of you. Write a short word in large, clear capital letters (I wrote ASTRA). Move slowly and leave space between each letter.</p><p class="lookslike"><b>What you'll get:</b> A glowing neon trail follows your fingertip and stays on screen, until the whole word glows in the air.</p><div class="prompt"><button class="copy" type="button">Copy</button>Track the tip of my index finger as I write in the air. Create a cinematic electric-blue neon trail that follows my fingertip precisely.
+
+Make the glowing strokes remain visible after I finish each letter, gradually forming the word <span class="hl">ASTRA</span>.
+
+Preserve my actual handwriting while subtly improving the letter shapes and spacing for readability.
+
+Add realistic neon bloom, subtle light reflections and small glowing particles.
+
+Mirror the footage if necessary so the text is readable from the viewer's perspective.
+
+Add realistic marker-on-glass writing sounds synchronized with each individual stroke.</div></div>
+
+<div class="fxc"><h3><b>2. Tearing reality apart</b>a window into space</h3><p class="how"><b>How to film:</b> Bring both hands together in front of your chest. Pretend you're grabbing an invisible surface between your fingers, then pull your hands apart as if you're tearing open a curtain. You don't need to grab your clothes.</p><p class="lookslike"><b>What you'll get:</b> A glowing tear opens between your hands and reveals a deep universe full of stars and nebulas.</p><div class="prompt"><button class="copy" type="button">Copy</button>As I pull my hands apart, create the illusion that I am physically tearing open reality.
+
+The opening should expand naturally between my hands, revealing a deep, cinematic universe filled with thousands of stars, colorful nebulas, cosmic dust and realistic spatial depth.
+
+Create irregular, glowing electric-blue edges with animated lightning and tiny sparks.
+
+Make the opening respond directly to the distance between my hands.
+
+Keep my face recognizable and visible.
+
+Add a deep cinematic tearing sound, electrical crackling and a subtle cosmic whoosh.</div></div>
+
+<div class="fxc"><h3><b>3. Electric energy ball</b>plasma between your palms</h3><p class="how"><b>How to film:</b> Hold your palms facing each other, close together. Slowly move them apart as if you're forming and controlling an invisible ball of energy. Look at the imaginary ball.</p><p class="lookslike"><b>What you'll get:</b> A plasma sphere grows between your hands, with lightning arcs to your fingertips and blue light on your face.</p><div class="prompt"><button class="copy" type="button">Copy</button>Create a realistic glowing plasma energy sphere between my palms.
+
+The sphere should grow as I move my hands apart and react naturally to my movements.
+
+Add detailed electric arcs connecting the sphere to my fingertips, swirling plasma, subtle sparks and realistic blue-white light illuminating my hands and face.
+
+Keep the effect controlled, elegant and cinematic.
+
+Add a synchronized electrical charging sound with subtle crackling.</div></div>
+
+<div class="fxc"><h3><b>4. Throwing an energy ball</b>a real object, turned into light</h3><p class="how"><b>How to film:</b> Use a small, light object, like a small ball. Throw it gently from one hand to the other, about twice. Keep the whole throw inside the frame.</p><p class="lookslike"><b>What you'll get:</b> The ball becomes a glowing energy sphere with a light trail that lands in each palm.</p><div class="prompt"><button class="copy" type="button">Copy</button>Track the physical object I throw between my hands and transform it into a glowing blue-white energy sphere.
+
+Follow its exact position and natural trajectory throughout the video.
+
+Add a luminous motion trail, small energy particles, realistic motion blur and subtle light reflections on my hands.
+
+Make the sphere appear to land naturally in each palm.
+
+Add directional whoosh sounds following the movement of the ball and a subtle energy impact sound at each catch.</div></div>
+
+<div class="fxc"><h3><b>5. Digital face scan</b>holographic wireframe</h3><p class="how"><b>How to film:</b> Look straight into the camera. Hold one hand upright beside your face and slowly swipe it across your face from one side to the other. Keep your head fairly still.</p><p class="lookslike"><b>What you'll get:</b> A blue 3D wireframe appears on your face right behind your hand, with a scanning beam moving down.</p><div class="prompt"><button class="copy" type="button">Copy</button>As I swipe my hand across my face, progressively reveal a futuristic holographic facial scan.
+
+Create a detailed electric-blue wireframe mesh that follows the three-dimensional contours of my face, including my eyes, nose, cheeks, lips and jawline.
+
+The mesh should appear behind my moving hand as if my hand is activating the scan.
+
+Add a luminous horizontal scanning beam moving down my face, subtle tracking points and realistic holographic lighting.
+
+Preserve my facial features and identity.
+
+Add a futuristic biometric scanning sound with subtle digital confirmation beeps.</div></div>
+
+<div class="fxc"><h3><b>6. Magic gold dust</b>blow it toward the camera</h3><p class="how"><b>How to film:</b> Hold your open palm flat, just below your mouth. Pretend you're holding something small and magical. Gently blow across your palm toward the camera.</p><p class="lookslike"><b>What you'll get:</b> A floating ball of golden particles bursts into thousands of sparkles that fly toward the viewer.</p><div class="prompt"><button class="copy" type="button">Copy</button>Create a small, perfectly spherical cluster of glowing golden particles floating just above my open palm.
+
+When I blow toward the camera, make the sphere break apart into thousands of individually animated golden particles.
+
+The particles should respond naturally to my breath, moving outward toward the camera with realistic turbulence, depth, changing particle sizes and soft cinematic bokeh.
+
+Add warm golden light reflections on my hand and face.
+
+Add a soft magical whoosh and delicate sparkling sound effects synchronized with the particles.</div></div>
+
+</div></div>
+
+<div id="create" class="step"><span class="num">Step 3</span><h2>How to create the effects</h2><ol class="steps"><li><div><b>Record your footage.</b> Follow the filming tips above.</div></li><li><div><b>Open Codex and choose Astra 6.3</b>, if it's available on your account.</div></li><li><div><b>Give Codex your video.</b> Give it access to a folder with your original video, or attach the video where that's supported.</div></li><li><div><b>Paste the master prompt</b> below.</div></li><li><div><b>Let Codex work.</b> It analyzes your footage and builds the effects with code. This can take a while.</div></li><li><div><b>Watch the result.</b></div></li><li><div><b>Ask for specific changes</b>, one or two at a time.</div></li><li><div><b>Export your finished video.</b></div></li></ol><div class="note"><b>Tip:</b> Working from a folder lets Codex use your full-resolution original. If you attach the video instead, use an MP4 or WebM file under 512 MB.</div></div>
+
+<div id="master" class="step"><span class="num">Step 4</span><h2>The master prompt</h2><p>This is the one. Copy it, paste it into Codex with your video, and let it work. Delete any effect you didn't film.</p><div class="prompt big"><span class="lbl">Master prompt</span><button class="copy" type="button">Copy</button>Act as a professional VFX artist, motion designer and creative coder.
+
+Analyze the original video I have provided and create cinematic visual effects directly on top of my footage using code.
+
+First, inspect the footage frame by frame and identify the gestures, movements, objects and timing of each action.
+
+Track my hands, fingertips, facial features and moving objects as accurately as possible.
+
+Create the following effects wherever the corresponding gestures appear:
+
+1. NEON WRITING
+Track my index finger as I write in the air. Create a glowing electric-blue neon trail that follows my fingertip and remains visible as handwritten text. Preserve my handwriting while improving readability.
+
+2. REALITY TEAR
+When I pull my hands apart, create a glowing tear in reality that reveals a deep universe filled with stars, nebulas and cosmic dust. Add irregular electrical edges that follow my hands.
+
+3. ENERGY BALL
+Create a realistic glowing plasma sphere between my palms, with animated lightning, sparks, electrical arcs and dynamic light reflections.
+
+4. ENERGY THROW
+Track the physical object I throw between my hands and transform it into a glowing energy ball with realistic motion trails and natural movement.
+
+5. DIGITAL FACE SCAN
+As I swipe my hand across my face, progressively reveal a luminous blue three-dimensional facial wireframe with a moving holographic scanning beam.
+
+6. MAGIC DUST
+Create a floating sphere of golden particles above my palm. When I blow on it, disperse the particles toward the camera using realistic physics, turbulence and depth.
+
+VISUAL QUALITY REQUIREMENTS:
+
+- Preserve my original footage and identity.
+- Do not regenerate or replace my face or body.
+- Preserve the original background unless an effect specifically requires changing it.
+- Use realistic lighting, reflections, depth, motion blur and particle physics.
+- Make the effects look cinematic and professionally composited.
+- Synchronize every effect precisely with my movements.
+- Avoid excessive glow, distracting graphics and unnecessary explosions.
+- Keep the effects visually consistent throughout the video.
+
+SOUND DESIGN:
+
+Create custom sound effects for each action using code.
+
+Include marker writing sounds, electrical crackling, energy charging, cinematic whooshes, subtle impacts, biometric scanning sounds and magical particle sounds.
+
+Synchronize each sound effect with the corresponding movement.
+
+Do not add background music.
+
+TECHNICAL REQUIREMENTS:
+
+- Use appropriate coding tools and video-processing libraries.
+- Work from the original full-resolution video file.
+- Preserve the original resolution and frame rate whenever possible.
+- Do not use reduced-resolution preview frames for the final export.
+- Keep the original video file unchanged.
+- Create a separate rendered output file.
+- Review the finished video and correct tracking, timing and compositing errors.
+- If the original full-resolution file cannot be accessed, tell me before producing the final export.
+
+DELIVERABLES:
+
+- A finished MP4 containing the visual effects and synchronized sound effects.
+- A separate WAV file containing the sound effects.
+- The editable source code used to create the effects.
+
+Please perform the actual editing, coding and rendering. Do not simply explain how I could do it myself.</div><p>I added my background music separately afterwards. That's why the prompt says no music.</p></div>
+
+<div id="refine" class="step"><span class="num">Step 5</span><h2>How to refine your results</h2><p>You don't need any special words. Just tell Codex what you want changed, in normal language. These are the ones I use most:</p>
+<div class="prompt small"><button class="copy" type="button">Copy</button>Make the effects look more realistic and less like a video game.</div>
+<div class="prompt small"><button class="copy" type="button">Copy</button>Improve the hand tracking so the effects follow my movements more precisely.</div>
+<div class="prompt small"><button class="copy" type="button">Copy</button>Make the lighting interact more naturally with my face and hands.</div>
+<div class="prompt small"><button class="copy" type="button">Copy</button>Make the energy ball smaller and more detailed.</div>
+<div class="prompt small"><button class="copy" type="button">Copy</button>Make the particles look more three-dimensional.</div>
+<div class="prompt small"><button class="copy" type="button">Copy</button>Reduce the glow and increase the fine details.</div>
+<div class="prompt small"><button class="copy" type="button">Copy</button>Review the video frame by frame and fix any tracking errors.</div>
+<div class="prompt small"><button class="copy" type="button">Copy</button>Make the sound effects more realistic and synchronize them with my gestures.</div>
+<div class="tips"><div class="tip"><span>1</span><div><b>Fix one thing at a time.</b> Small rounds of feedback work better than one long list.</div></div><div class="tip"><span>2</span><div><b>Name the moment.</b> "The energy ball at the start" is easier to fix than "the ball".</div></div></div></div>
+
+<div id="bonus" class="step"><span class="num">Bonus</span><h2>Make the same before-and-after reel</h2><p>This is how I made my Instagram Reel: the original on the left, the VFX version on the right, perfectly in sync. Paste this into the same Codex chat once your effects are done.</p><div class="prompt"><span class="lbl">Bonus prompt</span><button class="copy" type="button">Copy</button>Create a vertical 9:16 before-and-after comparison video using my original footage and the finished VFX footage.
+
+Place the original footage on the left and the edited footage on the right.
+
+Synchronize both videos perfectly.
+
+Use the same framing, scale and aspect ratio for every clip. Keep the entire original vertical frame visible without cropping the top or bottom.
+
+Create a minimalist black cinematic filmstrip frame around the two videos.
+
+Add a small, clean label at the top of each video: "<span class="hl">What I filmed</span>" above the original and "<span class="hl">What ChatGPT coded</span>" above the VFX version. Use the same font, size and position for both labels, and keep them inside the Instagram safe zone.
+
+Use the sound from the VFX version. Do not add background music.
+
+Export a finished MP4 in the highest resolution my original footage allows, and keep both source videos unchanged.</div></div>
+
+<p class="signoff">Have fun making magic! If you make one, tag me @shedoesai ♡</p><div class="waitbox"><div><h3>Want to edit every reel with AI?</h3><p>The Claude Editing Challenge: 3 days from idea to finished reel.</p></div><form class="wl-inline" novalidate><div class="wl-row"><input name="first_name" type="text" autocomplete="given-name" placeholder="First name" aria-label="First name" required><input name="email" type="email" autocomplete="email" inputmode="email" placeholder="Your email" aria-label="Email" required><button class="pill" type="submit">Join the waitlist</button><a class="pill ghost" href="/editing">Learn more</a></div><div class="hp" aria-hidden="true"><input name="company" type="text" tabindex="-1" autocomplete="off"></div><p class="err" role="alert" hidden></p><p class="fine">Free to join, no spam.</p></form></div></article>
+</div></section>
+<footer><div class="wrap">
+  <span>© Shedoesai ApS · <a href="https://www.instagram.com/shedoesai/">@shedoesai</a></span>
+  <span>Not affiliated with OpenAI, Anthropic or any tool or creator named here.</span>
+</div></footer>
+<script>
+document.querySelectorAll('.copy').forEach(btn=>btn.addEventListener('click',()=>{
+  const box=btn.parentElement.cloneNode(true);box.querySelectorAll('.copy,.lbl').forEach(n=>n.remove());
+  navigator.clipboard.writeText(box.innerText.trim()).then(()=>{btn.textContent='Copied ✓';setTimeout(()=>btn.textContent='Copy',1600)});
+}));
+</script>
+<script src="/guides/waitlist.js" defer></script>
+</body>
+</html>
